@@ -1,0 +1,44 @@
+test_extended_id_invalid (test_pdo.TestCanFrames.test_extended_id_invalid) ... ok
+test_extended_id_max (test_pdo.TestCanFrames.test_extended_id_max) ... ok
+test_negative_id_invalid (test_pdo.TestCanFrames.test_negative_id_invalid) ... ok
+test_no_canfd (test_pdo.TestCanFrames.test_no_canfd) ... ok
+test_payload_too_long (test_pdo.TestCanFrames.test_payload_too_long) ... ok
+test_standard (test_pdo.TestCanFrames.test_standard) ... ok
+test_standard_id_too_large (test_pdo.TestCanFrames.test_standard_id_too_large) ... ok
+test_empty (test_pdo.TestPdoCodec.test_empty) ... ok
+test_extended_roundtrip (test_pdo.TestPdoCodec.test_extended_roundtrip) ... ok
+test_invalid_channel (test_pdo.TestPdoCodec.test_invalid_channel) ... ok
+test_invalid_frame_value (test_pdo.TestPdoCodec.test_invalid_frame_value) ... ok
+test_invalid_sequence (test_pdo.TestPdoCodec.test_invalid_sequence) ... ok
+test_length_corrupt (test_pdo.TestPdoCodec.test_length_corrupt) ... ok
+test_mixed (test_pdo.TestPdoCodec.test_mixed) ... ok
+test_nonzero_inactive_slot (test_pdo.TestPdoCodec.test_nonzero_inactive_slot) ... ok
+test_nonzero_payload_padding (test_pdo.TestPdoCodec.test_nonzero_payload_padding) ... ok
+test_nonzero_reserved_padding (test_pdo.TestPdoCodec.test_nonzero_reserved_padding) ... ok
+test_reserved_bits (test_pdo.TestPdoCodec.test_reserved_bits) ... ok
+test_size (test_pdo.TestPdoCodec.test_size) ... ok
+test_standard_roundtrip (test_pdo.TestPdoCodec.test_standard_roundtrip) ... ok
+test_wrong_length (test_pdo.TestPdoCodec.test_wrong_length) ... ok
+test_wrong_type (test_pdo.TestPdoCodec.test_wrong_type) ... ok
+test_zero_can_id_valid (test_pdo.TestPdoCodec.test_zero_can_id_valid) ... ok
+test_first_is_new (test_pdo.TestSequenceMonitor.test_first_is_new) ... ok
+test_forward (test_pdo.TestSequenceMonitor.test_forward) ... ok
+test_repeat_is_old (test_pdo.TestSequenceMonitor.test_repeat_is_old) ... ok
+test_reverse (test_pdo.TestSequenceMonitor.test_reverse) ... ok
+test_separate_channels (test_pdo.TestSequenceMonitor.test_separate_channels) ... ok
+test_wrap (test_pdo.TestSequenceMonitor.test_wrap) ... ok
+test_bad_wkc_closes (test_workflow.TestMockWorkflow.test_bad_wkc_closes) ... ok
+test_empty_cycle (test_workflow.TestMockWorkflow.test_empty_cycle) ... ok
+test_exchange_without_open (test_workflow.TestMockWorkflow.test_exchange_without_open) ... ok
+test_input_malformed_cleanup (test_workflow.TestMockWorkflow.test_input_malformed_cleanup) ... ok
+test_mock_open_restricts_interface (test_workflow.TestMockWorkflow.test_mock_open_restricts_interface) ... ok
+test_op_lost_after_start (test_workflow.TestMockWorkflow.test_op_lost_after_start) ... ok
+test_op_refused (test_workflow.TestMockWorkflow.test_op_refused) ... ok
+test_refuses_real_master (test_workflow.TestMockWorkflow.test_refuses_real_master) ... ok
+test_sequence_increases (test_workflow.TestMockWorkflow.test_sequence_increases) ... ok
+test_successful_exchange (test_workflow.TestMockWorkflow.test_successful_exchange) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.001s
+
+OK
