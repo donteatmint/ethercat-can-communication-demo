@@ -1,0 +1,5 @@
+BACKEND: offline MockMaster (no NIC/hardware)
+PROCESS IMAGE: 4 channels x 24 bytes = 96 bytes
+WORKING COUNTER: mock 3/3
+RX ch=0 id=0x101 extended=False payload=AC 01 02 03 seq=2 fresh=True
+RX ch=2 id=0x1ABCDE extended=True payload=AC 10 20 seq=2 fresh=True
