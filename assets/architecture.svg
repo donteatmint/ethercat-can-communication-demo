@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">EtherCAT-to-CAN Communication Demo: offline architecture</title>
+  <desc id="desc">Application sends CAN frames into a generic PDO codec, then a PySOEM-style mock master checks SAFEOP, OP and WKC, exchanges a synthetic process image with a simulated gateway, and receives decoded messages.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081524"/><stop offset="1" stop-color="#132a43"/></linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0 0 L0 6 L8 3z" fill="#72d9cc"/></marker>
+  </defs>
+  <rect width="1200" height="660" rx="20" fill="url(#bg)"/>
+  <text x="52" y="62" fill="#fff" font-family="DejaVu Sans,Arial,sans-serif" font-size="31" font-weight="700">EtherCAT-to-CAN communication</text>
+  <text x="52" y="95" fill="#b3c8d8" font-family="DejaVu Sans,Arial,sans-serif" font-size="17">Personal software architecture demo  •  Python  •  offline validation</text>
+  <rect x="955" y="38" width="195" height="37" rx="18" fill="#173e46" stroke="#3a8e8d"/>
+  <text x="1052" y="63" text-anchor="middle" fill="#a5f8e5" font-size="15" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">NO HARDWARE</text>
+  <rect x="55" y="166" width="295" height="148" rx="14" fill="#1c344d" stroke="#56708b" stroke-width="1.5"/>
+  <text x="80" y="202" fill="#f5fbff" font-size="21" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Application layer</text>
+  <text x="80" y="237" fill="#b9d1e2" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">CANFrame / channel ID</text>
+  <text x="80" y="265" fill="#b9d1e2" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Standard + extended IDs</text>
+  <path d="M350 240 H428" stroke="#72d9cc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <rect x="440" y="166" width="328" height="148" rx="14" fill="#1b4650" stroke="#399a9b" stroke-width="1.5"/>
+  <text x="466" y="202" fill="#f5fbff" font-size="21" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">PDO serialization</text>
+  <text x="466" y="237" fill="#c8e5e3" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">4 channels × 24-byte slots</text>
+  <text x="466" y="265" fill="#c8e5e3" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Frame flags / sequence checks</text>
+  <path d="M768 240 H844" stroke="#72d9cc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <rect x="856" y="166" width="295" height="148" rx="14" fill="#1c344d" stroke="#56708b" stroke-width="1.5"/>
+  <text x="883" y="202" fill="#f5fbff" font-size="21" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Mock master</text>
+  <text x="883" y="237" fill="#b9d1e2" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">PySOEM-style API lifecycle</text>
+  <text x="883" y="265" fill="#b9d1e2" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">SAFEOP / OP / WKC</text>
+  <path d="M1004 314 V365" stroke="#72d9cc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <text x="1023" y="350" fill="#b0d9d4" font-size="14" font-family="DejaVu Sans,Arial,sans-serif">exchange()</text>
+  <rect x="856" y="374" width="295" height="116" rx="14" fill="#1c344d" stroke="#56708b" stroke-width="1.5"/>
+  <text x="883" y="408" fill="#f5fbff" font-size="21" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Simulated gateway</text>
+  <text x="883" y="441" fill="#b9d1e2" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Synthetic response frames</text>
+  <text x="883" y="466" fill="#b9d1e2" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">No NIC, motor, or slave device</text>
+  <path d="M856 433 H768" stroke="#72d9cc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <rect x="440" y="374" width="328" height="116" rx="14" fill="#1b4650" stroke="#399a9b" stroke-width="1.5"/>
+  <text x="466" y="409" fill="#f5fbff" font-size="21" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">PDO decoding</text>
+  <text x="466" y="440" fill="#c8e5e3" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Byte parsing / ID validation</text>
+  <text x="466" y="466" fill="#c8e5e3" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Feedback freshness monitoring</text>
+  <path d="M440 433 H351" stroke="#72d9cc" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+  <rect x="55" y="374" width="295" height="116" rx="14" fill="#1c344d" stroke="#56708b" stroke-width="1.5"/>
+  <text x="80" y="409" fill="#f5fbff" font-size="21" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">Offline results</text>
+  <text x="80" y="439" fill="#b9d1e2" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Decoded CAN replies</text>
+  <text x="80" y="466" fill="#b9d1e2" font-size="16" font-family="DejaVu Sans,Arial,sans-serif">Unit-test assertions</text>
+  <path d="M55 543 H1151" stroke="#34536b" stroke-width="1.5"/>
+  <text x="55" y="583" fill="#9ed5d6" font-size="16" font-weight="700" font-family="DejaVu Sans,Arial,sans-serif">DESIGN-ONLY SAMPLE</text>
+  <text x="55" y="612" fill="#b3c8d8" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">Hypothetical PDO format; mock WKC and acknowledgments are NOT real bus measurements.</text>
+  <text x="55" y="638" fill="#b3c8d8" font-size="15" font-family="DejaVu Sans,Arial,sans-serif">No proprietary motor protocol, device-specific mapping, or production hardware functionality.</text>
+</svg>
