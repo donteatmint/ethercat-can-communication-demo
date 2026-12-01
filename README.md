@@ -83,9 +83,14 @@ Selected oscilloscope photographs from an earlier **real-hardware CAN integratio
 
 > Photographs are cropped to their oscilloscope displays. They are historical project observations, separate from this simulator.
 
+| Repeated CAN activity (1.20 kHz instrument readout) | Repeated activity (546 Hz instrument readout) | Microsecond-scale pulse detail |
+|---|---|---|
+| ![CAN oscilloscope capture A](assets/historical-scope/capture-a-1p198khz.jpg) | ![CAN oscilloscope capture B](assets/historical-scope/capture-b-546hz.jpg) | ![CAN oscilloscope capture C](assets/historical-scope/capture-c-bit-pattern.jpg) |
+
+
 ## CI test verification
 
-GitHub Actions runs the offline unit tests on Python 3.10, 3.12 and 3.13. The workflow is included but has not yet been executed on GitHub. The local test log is saved in [`assets/offline-test-results.txt`](assets/offline-test-results.txt).
+GitHub Actions runs the offline unit tests on Python 3.10, 3.12 and 3.13. You can review the current [CI results](https://github.com/donteatmint/ethercat-can-communication-demo/actions/workflows/tests.yml). The local test log is saved in [`assets/offline-test-results.txt`](assets/offline-test-results.txt).
 
 ## Rights and licensing
 
